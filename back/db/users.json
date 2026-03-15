@@ -1,0 +1,22 @@
+[
+  {
+    "userName": "aluno",
+    "userEmail": "aluno1@teste.com",
+    "password": "$2a$10$VK1PRW9ntA5qquBW4mjF9u9H3YXjeBrKCo0KrOWhugJsRr3qKd6ba"
+  },
+  {
+    "userName": "g",
+    "userEmail": "g1@gmail.com",
+    "password": "$2a$10$ubnsAxNaQ.luy9YUkBp5S.AjMw6pkaFI.YKye.3TzyAGsGHJazIYG"
+  },
+  {
+    "userName": "gsu",
+    "userEmail": "gsu",
+    "password": "$2a$10$0uPU5Vc5/vKJZqcOC5gZMuD.K8tXvKqDTCzSo/F33xSxiISzyw9dW"
+  },
+  {
+    "userName": "gsu",
+    "userEmail": "gsu@oi",
+    "password": "$2a$10$aZo84bmYwbkuAPtamy08yOsL2gg/VWwbRg2J6yGy/ZE.pTuAdTxB2"
+  }
+]
